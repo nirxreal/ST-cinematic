@@ -1,0 +1,10 @@
+{
+  "name": "ÉNERGIA — Laboratoire d’étude",
+  "short_name": "ÉNERGIA",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07111b",
+  "theme_color": "#07111b",
+  "icons": []
+}
